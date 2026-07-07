@@ -1,0 +1,4 @@
+interface:
+  display_name: "GIF 500K Converter"
+  short_description: "Batch convert videos into compact looping GIFs"
+  default_prompt: "Use $gif-500k-converter to convert these videos into compact looping GIFs under a target file size."
